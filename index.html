@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L&amp;L Perfume — لوجى اند لارا برفيوم</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0e13'/%3E%3Cpath d='M12 44l4-22 10 10 6-14 6 14 10-10 4 22H12zm4 4h32v4H16v-4z' fill='%23c9ad6a'/%3E%3C/svg%3E" />
+  <meta name="description" content="متجر L&L Perfume لبيع أشهر العطور العالمية والشرقية وعطور النيش الفاخرة بتركيز Eau de Parfum وثبات يدوم طوال اليوم مع توصيل سريع لجميع المحافظات." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;500;600;700;800&family=Cinzel:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    شحن مجاني لجميع المحافظات للطلبات فوق <strong>1,500 ج.م</strong> · استخدم كود
+    <button type="button" class="promo-chip" id="promoChipBtn" title="اضغط لنسخ الكود">LL10</button>
+    لخصم <strong>10%</strong> على طلبك الأول
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" aria-label="L&L Perfume الصفحة الرئيسية">
+        <div class="brand-crest-wrap">
+          <img data-img="logo_crest" src="assets/logo_crest.webp" alt="شعار L&L Perfume" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">L&amp;L PERFUME</span>
+          <span class="brand-sub">لوجى اند لارا برفيوم</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#home" class="nav-link active">الرئيسية</a>
+        <a href="#shop" class="nav-link">المتجر</a>
+        <a href="#collections" class="nav-link">العائلات العطرية</a>
+        <a href="#story" class="nav-link">قصتنا</a>
+        <button type="button" class="nav-link" id="openQuizNav">اكتشف عطرك</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="focusSearchBtn" aria-label="بحث عن عطر" title="بحث">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" id="openWishBtn" aria-label="المفضلة" title="المفضلة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span class="badge-count" id="wishBadge">0</span>
+        </button>
+        <button type="button" class="icon-btn" id="openCartBtn" aria-label="سلة التسوق" title="سلة التسوق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="badge-count" id="cartBadge">0</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#home" class="nav-link">الرئيسية</a>
+      <a href="#shop" class="nav-link">المتجر</a>
+      <a href="#collections" class="nav-link">العائلات العطرية</a>
+      <a href="#story" class="nav-link">قصتنا</a>
+      <a href="#reviews" class="nav-link">آراء العملاء</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <img class="hero-bg" data-img="hero_banner" src="assets/hero_banner.webp" alt="مجموعة عطور L&L Perfume الفاخرة" />
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="line"></span>
+            <span>L&amp;L PERFUME · EAU DE PARFUM</span>
+          </div>
+          <h1 class="hero-title">فخامة العطر تبدأ<br />من اللمسة الأولى</h1>
+          <p class="hero-desc">
+            مجموعة مختارة من أشهر وأرقى العطور العالمية والشرقية وعطور النيش، مصاغة بزيوت فرنسية عالية النقاء وتركيز يدوم طوال اليوم ليمنحك حضوراً ملكياً لا يُنسى.
+          </p>
+          <div class="hero-actions">
+            <a href="#shop" class="btn btn-gold">تسوق المجموعة الآن</a>
+            <button type="button" class="btn btn-outline" id="openQuizHero">اكتشف عطرك المثالي</button>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>+16</strong>
+              <span>عطراً عالمياً شهيراً</span>
+            </div>
+            <div class="hero-stat">
+              <strong>24H</strong>
+              <span>ثبات عالي وفوحان</span>
+            </div>
+            <div class="hero-stat">
+              <strong>4.9/5</strong>
+              <span>تقييم عملائنا</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Pillars Strip -->
+    <section class="pillars" aria-label="مميزات المتجر">
+      <div class="container pillars-grid">
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </div>
+          <div>
+            <h3>زيوت فرنسية نقية</h3>
+            <p>أجود الخامات العطرية العالمية</p>
+          </div>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="12" cy="12" r="9"/>
+              <polyline points="12 7 12 12 15.5 14"/>
+            </svg>
+          </div>
+          <div>
+            <h3>ثبات يدوم طوال اليوم</h3>
+            <p>تركيز Eau de Parfum &amp; Extrait</p>
+          </div>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <polyline points="20 12 20 22 4 22 4 12"/>
+              <rect x="2" y="7" width="20" height="5"/>
+              <line x1="12" y1="22" x2="12" y2="7"/>
+              <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
+              <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+            </svg>
+          </div>
+          <div>
+            <h3>تغليف ملكي للهدايا</h3>
+            <p>علب فاخرة تليق بمن تحب</p>
+          </div>
+        </div>
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <rect x="1" y="3" width="15" height="13"/>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+              <circle cx="5.5" cy="18.5" r="2.5"/>
+              <circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <div>
+            <h3>شحن سريع لكل المحافظات</h3>
+            <p>مع إمكانية الدفع عند الاستلام</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog / Shop Section -->
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">SIGNATURE COLLECTION</div>
+          <h2 class="section-title">أشهر العطور العالمية والأكثر طلباً</h2>
+          <p class="section-subtitle">16 عطراً أيقونياً بأسعار موحدة: <strong>30 مل</strong> بـ 175 ج.م · <strong>50 مل</strong> بـ 275 ج.م · <strong>100 مل</strong> بـ 475 ج.م</p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="تصنيفات العطور"></div>
+          <div class="toolbar-row">
+            <div class="search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="11" cy="11" r="7"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input type="search" id="searchInput" class="search-input" placeholder="ابحث باسم العطر أو النوتة (مثال: سوفاج، عود، فانيليا)..." />
+            </div>
+            <div class="toolbar-meta">
+              <span class="result-count" id="resultCount"></span>
+              <select id="sortSelect" class="sort-select" aria-label="ترتيب العطور">
+                <option value="popular">الأكثر شهرة</option>
+                <option value="rating">الأعلى تقييماً</option>
+                <option value="price-asc">السعر: من الأقل للأعلى</option>
+                <option value="price-desc">السعر: من الأعلى للأقل</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Curated Collections / Families -->
+    <section class="section collections-section" id="collections">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">FRAGRANCE FAMILIES</div>
+          <h2 class="section-title">تصفح حسب العائلة العطرية</h2>
+          <p class="section-subtitle">اختر الطابع العطري الأقرب لذوقك واكتشف التوليفات المختارة بعناية</p>
+        </div>
+
+        <div class="collections-grid">
+          <div class="collection-card" data-jump-cat="oud">
+            <img data-img="oud_royal" src="assets/oud_royal.webp" alt="عطور العود والشرقيات" />
+            <div class="collection-info">
+              <span>فخامة عربية</span>
+              <h3>شرقي وعود</h3>
+              <p>عود مدخن، بخور، زعفران، وورد دمشقي</p>
+            </div>
+          </div>
+          <div class="collection-card" data-jump-cat="niche">
+            <img data-img="ruby_rouge" src="assets/ruby_rouge.webp" alt="عطور النيش الفاخرة" />
+            <div class="collection-info">
+              <span>تميز استثنائي</span>
+              <h3>نيش فاخرة</h3>
+              <p>باكارات روج، أفينتوس، أنجيلز شير وإيماجينيشن</p>
+            </div>
+          </div>
+          <div class="collection-card" data-jump-cat="vanilla">
+            <img data-img="musk_velvet" src="assets/musk_velvet.webp" alt="عطور الفانيليا والمسك" />
+            <div class="collection-info">
+              <span>دفء وأنوثة</span>
+              <h3>فانيليا ومسك</h3>
+              <p>روائح دافئة مخملية لعشاق السويت والنظافة</p>
+            </div>
+          </div>
+          <div class="collection-card" data-jump-cat="fresh">
+            <img data-img="fresh_blue" src="assets/fresh_blue.webp" alt="العطور المنعشة والصيفية" />
+            <div class="collection-info">
+              <span>انتعاش يومي</span>
+              <h3>منعش وصيفي</h3>
+              <p>برغموت، نعناع، حمضيات، وأمبروكسان</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Story & Full Logo Showcase -->
+    <section class="section" id="story">
+      <div class="container story-grid">
+        <div class="story-logo-frame">
+          <img data-img="logo_full" src="assets/logo_full.webp" alt="الشعار الملكي لعلامة L&L Perfume" />
+        </div>
+        <div class="story-content">
+          <div class="section-eyebrow" style="margin-bottom:14px;">THE HOUSE OF L&amp;L</div>
+          <h2>هوية ملكية تُجسد فن العطور الراقية</h2>
+          <p>
+            في <strong>L&amp;L Perfume</strong> نؤمن بأن العطر ليس مجرد رائحة عابرة، بل هو توقيعك الخاص الذي يعكس ذوقك وحضورك في كل مكان. لذلك جمعنا لك أشهر العطور العالمية والأكثر طلباً في العالم العربي بتركيزات عالية وزيوت فرنسية منتقاة بعناية.
+          </p>
+          <p>
+            تصل إليك كل زجاجة معبأة ومغلفة بعناية فائقة لتكون جاهزة للاستخدام الشخصي أو للإهداء في أرقى المناسبات، مع ضمان الثبات والرضا التام عن كل طلب.
+          </p>
+          <div class="story-features">
+            <div class="story-feat">
+              <strong>تركيز زيوت +25%</strong>
+              <span>أداء قوي وفوحان متوازن يملأ المكان بأناقة</span>
+            </div>
+            <div class="story-feat">
+              <strong>3 أحجام تناسبك</strong>
+              <span>30 مل للسفر والتجربة، 50 مل و100 مل للاستخدام اليومي</span>
+            </div>
+            <div class="story-feat">
+              <strong>توصيل خلال 48 ساعة</strong>
+              <span>القاهرة والجيزة والإسكندرية وجميع محافظات مصر</span>
+            </div>
+            <div class="story-feat">
+              <strong>محتار في الاختيار؟</strong>
+              <span>جرب أداة اكتشاف العطر المثالي في أقل من دقيقة</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn-gold" id="openQuizStory">ابدأ اختبار اختيار العطر</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">CLIENT VOICES</div>
+          <h2 class="section-title">ماذا يقول عملاؤنا؟</h2>
+          <p class="section-subtitle">آراء حقيقية من عشاق الفخامة والثبات العالي</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"بصراحة جربت باكارات روج 540 وسترونجر ويذ يو من L&amp;L، الثبات رهيب بيفضل في الملابس لتاني يوم والتغليف شيك جداً ينفع هدية فخمة."</p>
+            <div class="review-author">
+              <strong>كريم عبد الرحمن</strong>
+              <span>القاهرة</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"طلبت عطر ليبر ومسك الطهارة الملكي ووصلوني في أقل من يومين. الريحة قريبة جداً للأصلي وهادية وراقية، أكيد هطلب تاني قريب."</p>
+            <div class="review-author">
+              <strong>نوران حسن</strong>
+              <span>الإسكندرية</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"عود وود وأفينتوس فوق الممتاز! فكرة إن فيه حجم 30 مل للتجربة خلتني أجرب أكتر من عطر قبل ما أختار الـ 100 مل. شغل احترافي فعلاً."</p>
+            <div class="review-author">
+              <strong>محمد طارق</strong>
+              <span>الجيزة</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="#home" class="brand-link">
+            <div class="brand-crest-wrap">
+              <img data-img="logo_crest" src="assets/logo_crest.webp" alt="شعار L&L Perfume" />
+            </div>
+            <div class="brand-text">
+              <span class="brand-name">L&amp;L PERFUME</span>
+              <span class="brand-sub">لوجى اند لارا برفيوم</span>
+            </div>
+          </a>
+          <p>وجهتك الأولى لأشهر العطور العالمية والشرقية وعطور النيش الفاخرة بأسعار مميزة وجودة وثبات استثنائي في جميع أنحاء مصر.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>أقسام المتجر</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-jump-cat="bestseller">الأكثر مبيعاً</button></li>
+            <li><button type="button" data-jump-cat="men">عطور رجالي</button></li>
+            <li><button type="button" data-jump-cat="women">عطور حريمي</button></li>
+            <li><button type="button" data-jump-cat="unisex">عطور للجنسين</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>العائلات العطرية</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-jump-cat="oud">شرقي وعود</button></li>
+            <li><button type="button" data-jump-cat="niche">نيش فاخرة</button></li>
+            <li><button type="button" data-jump-cat="vanilla">فانيليا ومسك</button></li>
+            <li><button type="button" data-jump-cat="fresh">منعش وصيفي</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>التواصل وطرق الدفع</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <span>واتساب</span>
+              <a href="https://wa.me/201280894761" target="_blank" rel="noopener noreferrer">01280894761</a>
+            </li>
+            <li>
+              <span>InstaPay</span>
+              <span class="num">01280894761</span>
+            </li>
+            <li>
+              <span>فودافون كاش</span>
+              <span class="num">01068368615</span>
+            </li>
+          </ul>
+          <a href="https://wa.me/201280894761" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm btn-block" style="margin-top:14px;">تواصل معنا على واتساب</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 L&amp;L Perfume. جميع الحقوق محفوظة.</span>
+        <span>واتساب: 01280894761 · InstaPay: 01280894761 · فودافون كاش: 01068368615</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Contact Button -->
+  <a href="https://wa.me/201280894761" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="تواصل عبر واتساب 01280894761" title="تواصل واتساب: 01280894761">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.83-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+  </a>
+
+  <!-- Shared Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <aside class="drawer" id="cartDrawer" aria-label="سلة التسوق">
+    <div class="drawer-header">
+      <h3>سلة التسوق</h3>
+      <button type="button" class="close-btn" data-close aria-label="إغلاق">✕</button>
+    </div>
+    <div class="shipping-progress" id="shippingProgress"></div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-footer" id="cartFooter">
+      <div>
+        <div class="promo-row">
+          <input type="text" id="promoInput" placeholder="كود الخصم (مثال: LL10)" />
+          <button type="button" class="btn btn-outline btn-sm" id="applyPromoBtn">تطبيق</button>
+        </div>
+        <div class="promo-msg" id="promoMsg"></div>
+      </div>
+      <div class="summary-lines">
+        <div class="summary-line"><span>المجموع الفرعي</span><span id="sumSubtotal" class="tabular-nums">0 ج.م</span></div>
+        <div class="summary-line discount" id="sumDiscountLine" style="display:none;"><span>الخصم</span><span id="sumDiscount" class="tabular-nums">0 ج.م</span></div>
+        <div class="cart-gov-row">
+          <label for="cartGovSelect" style="font-size:.82rem;color:var(--text-stone);">محافظة الشحن</label>
+          <select id="cartGovSelect" class="cart-gov-select" aria-label="اختر محافظة الشحن"></select>
+        </div>
+        <div class="summary-line"><span>الشحن</span><span id="sumShipping" class="tabular-nums">0 ج.م</span></div>
+        <div class="summary-line total"><span>الإجمالي</span><span id="sumTotal" class="tabular-nums">0 ج.م</span></div>
+      </div>
+      <button type="button" class="btn btn-gold btn-block" id="checkoutBtn">إتمام الطلب</button>
+    </div>
+  </aside>
+
+  <!-- Wishlist Slide-Over Drawer -->
+  <aside class="drawer" id="wishDrawer" aria-label="المفضلة">
+    <div class="drawer-header">
+      <h3>قائمة المفضلة</h3>
+      <button type="button" class="close-btn" data-close aria-label="إغلاق">✕</button>
+    </div>
+    <div class="drawer-body" id="wishBody"></div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-label="تفاصيل العطر">
+    <div class="modal-card" id="quickViewContent"></div>
+  </div>
+
+  <!-- Scent Finder Quiz Modal -->
+  <div class="modal" id="quizModal" role="dialog" aria-modal="true" aria-label="مساعد اختيار العطر">
+    <div class="modal-card narrow">
+      <div class="modal-header">
+        <h3>اكتشف عطرك المثالي</h3>
+        <button type="button" class="close-btn" data-close aria-label="إغلاق">✕</button>
+      </div>
+      <div id="quizBody"></div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="إتمام الطلب">
+    <div class="modal-card narrow">
+      <div class="modal-header">
+        <h3>إتمام الطلب</h3>
+        <button type="button" class="close-btn" data-close aria-label="إغلاق">✕</button>
+      </div>
+      <div id="checkoutBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
